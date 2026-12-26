@@ -44,10 +44,8 @@ latest_posts:
 
 <section id="bio" class="home-section">
   <h2>Bio</h2>
-  <p>I'm a DPhil candidate in <strong>Statistics and Materials</strong> at the <strong>University of Oxford</strong>, and part of Charlotte Deane's <a href="https://opig.stats.ox.ac.uk/" target="_blank" rel="noopener">Oxford Protein Informatics Group</a>. My research asks which architecture a set of protein building blocks will assemble into, and how to run that question backwards: given the display geometry you want a vaccine scaffold to have, which building blocks do you need to get it?</p>
-  <p>Protein nanocages are currently designed by docking known building blocks into a symmetry chosen from a handful of precedents, so the architecture that comes out is something you observe rather than something you specify. I'm building a parameterisation of the full space of capsid architectures, and a probabilistic model over it, so that geometry becomes an input to design and polymorphism can be scored before anything is synthesised.</p>
-  <p>The wider work sits at the intersection of <strong>generative AI and the physical sciences</strong> — applying diffusion models, normalising flows, and Bayesian inference to problems in physics, metrology, and structural design. Previously I completed an <strong>MRes in Machine Learning in the Physical Sciences</strong> (Distinction) at <strong>Imperial College London</strong>, modelling the quantum apparatus used in dark-matter and gravitational-wave research, and worked as a <strong>Scientist at the National Physical Laboratory (NPL)</strong>, where I built generative models to calibrate a European Space Agency satellite for the TRUTHS climate mission.</p>
-  <p>I was a <strong>STEM for Britain 2025 finalist</strong>, presenting my research at the UK Parliament.</p>
+  <p>I'm a DPhil student in Statistics and Materials at the University of Oxford, in the <a href="https://opig.stats.ox.ac.uk/" target="_blank" rel="noopener">Oxford Protein Informatics Group</a>. I work on cyclic peptide design, capsid design and machine learning.</p>
+  <p>Before that I was a scientist at the National Physical Laboratory, and did an MRes in machine learning at Imperial College London. I presented my MRes research in Parliament as a STEM for Britain finalist in 2025.</p>
 </section>
 
 <section id="vitae" class="home-section">
