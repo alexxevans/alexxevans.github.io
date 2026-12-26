@@ -44,7 +44,7 @@ latest_posts:
 
 <section id="bio" class="home-section">
   <h2>Bio</h2>
-  <p>I'm a DPhil student in Statistics and Materials at the University of Oxford, in the <a href="https://opig.stats.ox.ac.uk/" target="_blank" rel="noopener">Oxford Protein Informatics Group</a>. I work on cyclic peptide design, capsid design and machine learning.</p>
+  <p>I'm a DPhil student in the departments of Statistics and Materials at the University of Oxford, and member of the <a href="https://opig.stats.ox.ac.uk/" target="_blank" rel="noopener">Oxford Protein Informatics Group</a>. I work on cyclic peptide design, capsid design and machine learning.</p>
   <p>Before that I was a scientist at the National Physical Laboratory, and did an MRes in machine learning at Imperial College London. I presented my MRes research in Parliament as a STEM for Britain finalist in 2025.</p>
 </section>
 
